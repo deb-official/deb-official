@@ -2,11 +2,41 @@
 
 PhD candidate in Computer Science at Northeastern University ([Khoury College of Computer Sciences](https://www.khoury.northeastern.edu)), advised by Javed A. Aslam and Byron C. Wallace.
 
-I work on learning and reasoning in large output spaces, mechanistic interpretability, and model distillation.
+[![Website](https://img.shields.io/badge/debjyoti.org-24292f?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPGNpcmNsZSBjeD0iMTIiIGN5PSIxMiIgcj0iOSIvPjxwYXRoIGQ9Ik0zIDEyaDE4TTEyIDNjMi42IDIuNiAzLjggNS42IDMuOCA5cy0xLjIgNi40LTMuOCA5Yy0yLjYtMi42LTMuOC01LjYtMy44LTlTOS40IDUuNiAxMiAzWiIvPjwvc3ZnPg%3D%3D)](https://debjyoti.org)
+[![Google Scholar](https://img.shields.io/badge/Google_Scholar-4285F4?style=flat-square&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=EVdVapAAAAAJ)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI2ZmZiIgZD0iTTIwLjQ0NyAyMC40NTJoLTMuNTU0di01LjU2OWMwLTEuMzI4LS4wMjctMy4wMzctMS44NTItMy4wMzctMS44NTMgMC0yLjEzNiAxLjQ0NS0yLjEzNiAyLjkzOXY1LjY2N0g5LjM1MVY5aDMuNDE0djEuNTYxaC4wNDZjLjQ3Ny0uOSAxLjYzNy0xLjg1IDMuMzctMS44NSAzLjYwMSAwIDQuMjY3IDIuMzcgNC4yNjcgNS40NTV2Ni4yODZ6TTUuMzM3IDcuNDMzYy0xLjE0NCAwLTIuMDYzLS45MjYtMi4wNjMtMi4wNjUgMC0xLjEzOC45Mi0yLjA2MyAyLjA2My0yLjA2MyAxLjE0IDAgMi4wNjQuOTI1IDIuMDY0IDIuMDYzIDAgMS4xMzktLjkyNSAyLjA2NS0yLjA2NCAyLjA2NXptMS43ODIgMTMuMDE5SDMuNTU1VjloMy41NjR2MTEuNDUyek0yMi4yMjUgMEgxLjc3MUMuNzkyIDAgMCAuNzc0IDAgMS43Mjl2MjAuNTQyQzAgMjMuMjI3Ljc5MiAyNCAxLjc3MSAyNGgyMC40NTFDMjMuMiAyNCAyNCAyMy4yMjcgMjQgMjIuMjcxVjEuNzI5QzI0IC43NzQgMjMuMiAwIDIyLjIyMiAwaC4wMDN6Ii8%2BPC9zdmc%2B)](https://linkedin.com/in/debjyotisaharoy)
+[![X](https://img.shields.io/badge/%40debjyotisaharoy-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/debjyotisaharoy)
 
-### Selected work
+I study how language models choose a few right answers from thousands of candidates, and how to teach smaller models where to look.
 
-- **PLANT**: *Don't Pay Attention, PLANT It: Pretraining Attention via Learning-to-Rank*. NeurIPS 2026 (Main Track). [Paper](https://arxiv.org/abs/2410.23066) · [Code](https://github.com/deb-official/plant)
-- **MISTILL**: *Characterize Then Distill: Mechanistic Reasoning in Large Output Spaces*. Preprint, 2026. [Paper](https://arxiv.org/abs/2606.06840) · code coming soon
+### Research
 
-[debjyoti.org](https://debjyoti.org) · [Google Scholar](https://scholar.google.com/citations?user=EVdVapAAAAAJ) · [LinkedIn](https://linkedin.com/in/debjyotisaharoy) · [X](https://x.com/debjyotisaharoy)
+- **Large output spaces.** Choosing a document's few labels from thousands to millions of candidates, when most labels have only a handful of training examples.
+- **Mechanistic interpretability of reasoning.** Which components make a decision? In clinical coding, I measure each attention head's causal effect by removing it and by transplanting it into another patient's note.
+- **Making smaller models better.** Attention pretraining: PLANT plants label-specific attention before fine-tuning begins. Mechanistic distillation: MISTILL teaches a student where to look as well as what to write.
+
+### Publications
+
+**Don't Pay Attention, PLANT It: Pretraining Attention via Learning-to-Rank**<br>
+**Debjyoti Saha Roy**, Byron C. Wallace, Javed A. Aslam<br>
+*NeurIPS 2026, Main Track*
+
+[![Project page](https://img.shields.io/badge/project-debjyoti.org%2Fplant-24292f?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPGNpcmNsZSBjeD0iMTIiIGN5PSIxMiIgcj0iOSIvPjxwYXRoIGQ9Ik0zIDEyaDE4TTEyIDNjMi42IDIuNiAzLjggNS42IDMuOCA5cy0xLjIgNi40LTMuOCA5Yy0yLjYtMi42LTMuOC01LjYtMy44LTlTOS40IDUuNiAxMiAzWiIvPjwvc3ZnPg%3D%3D)](https://debjyoti.org/plant/)
+[![arXiv](https://img.shields.io/badge/arXiv-2410.23066-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2410.23066)
+[![Code](https://img.shields.io/badge/code-deb--official%2Fplant-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/deb-official/plant)
+
+We plant label-specific attention before fine-tuning begins: a backbone-agnostic strategy for large label spaces that outperforms state-of-the-art methods, with the largest gains on rare labels.
+
+**Characterize Then Distill: Mechanistic Reasoning in Large Output Spaces**<br>
+**Debjyoti Saha Roy**<br>
+*arXiv preprint, 2026*
+
+[![arXiv](https://img.shields.io/badge/arXiv-2606.06840-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2606.06840)
+[![Code](https://img.shields.io/badge/code-deb--official%2Fmistill-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/deb-official/mistill)
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25010693-1682D4?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHJlY3QgeD0iMyIgeT0iNCIgd2lkdGg9IjE4IiBoZWlnaHQ9IjQiIHJ4PSIxIi8%2BPHBhdGggZD0iTTUgOHYxMWExIDEgMCAwIDAgMSAxaDEyYTEgMSAwIDAgMCAxLTFWOE0xMCAxMmg0Ii8%2BPC9zdmc%2B)](https://doi.org/10.5281/zenodo.25010693)
+
+Reasoning-trained language models can pick a document's few labels from thousands of candidates, zero-shot. We ask which components make these choices, and whether a student can be taught where to look as well as what to write.
+
+---
+
+<sub>News, talks and the research in more depth at [debjyoti.org](https://debjyoti.org).</sub>
