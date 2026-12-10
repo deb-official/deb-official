@@ -35,7 +35,7 @@ and how to teach smaller models **where to look**.
 **Making smaller models better.** Attention pretraining and mechanistic distillation: **PLANT** plants label-specific attention before fine-tuning begins; **MISTILL** teaches a student *where to look* as well as *what to write*.
 
 <div align="center">
-  <img src="plant-attention.gif" alt="PLANT moves each label's attention onto the words that signal it — a clinical note with attention highlights shifting from random to planted" width="720" />
+  <img src="plant-attention.gif" alt="PLANT moves each label's attention onto the words that signal it — a clinical note with attention highlights shifting from random to planted" width="560" />
   <br>
   <sub>PLANT at work: attention over a clinical note, random start vs. planted. <a href="https://debjyoti.org/plant/">debjyoti.org/plant</a></sub>
 </div>
