@@ -1,5 +1,11 @@
 <div align="center">
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="banner-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="banner.svg" />
+  <img src="banner.svg" alt="Debjyoti Saha Roy — Large output spaces, interpretable reasoning" width="100%" />
+</picture>
+
 # Debjyoti Saha Roy
 
 **PhD candidate in Computer Science · Northeastern University**<br>
@@ -7,6 +13,8 @@
 
 I study how language models choose a few right answers from thousands of candidates —<br>
 and how to teach smaller models **where to look**.
+
+**On the job market for research scientist roles · defending May 2027**
 
 [![Website](https://img.shields.io/badge/debjyoti.org-000000?style=flat-square&logo=safari&logoColor=white)](https://debjyoti.org)
 [![Google Scholar](https://img.shields.io/badge/Google%20Scholar-4285F4?style=flat-square&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=EVdVapAAAAAJ)
@@ -25,6 +33,12 @@ and how to teach smaller models **where to look**.
 **Mechanistic interpretability of reasoning.** Which components make a decision? In clinical coding, I measure each attention head's causal effect by ablating it — and by transplanting it into another patient's note.
 
 **Making smaller models better.** Attention pretraining and mechanistic distillation: **PLANT** plants label-specific attention before fine-tuning begins; **MISTILL** teaches a student *where to look* as well as *what to write*.
+
+<div align="center">
+  <img src="plant-attention.gif" alt="PLANT moves each label's attention onto the words that signal it — a clinical note with attention highlights shifting from random to planted" width="720" />
+  <br>
+  <sub>PLANT at work: attention over a clinical note, random start vs. planted. <a href="https://debjyoti.org/plant/">debjyoti.org/plant</a></sub>
+</div>
 
 ## 📝 Selected Publications
 
