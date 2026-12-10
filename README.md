@@ -65,6 +65,10 @@ We plant label-specific attention before fine-tuning begins: a backbone-agnostic
 
 Reasoning-trained language models can pick a document's few labels from thousands of candidates, zero-shot. We ask which components make these choices, and whether a student can be taught where to look as well as what to write.
 
+<div align="center">
+  <img src="mistill-heads.gif" alt="Of 1,600 attention heads in Qwen3-14B, the same 8 carry the decision — ablating them removes 62% of the logit margin, and patching them into another patient's note restores 67%" width="560" />
+</div>
+
 [![arXiv](https://img.shields.io/badge/arXiv-2606.06840-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2606.06840)
 [![Code](https://img.shields.io/badge/code-deb--official%2Fmistill-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/deb-official/mistill)
 [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25010693-1682D4?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHJlY3QgeD0iMyIgeT0iNCIgd2lkdGg9IjE4IiBoZWlnaHQ9IjQiIHJ4PSIxIi8%2BPHBhdGggZD0iTTUgOHYxMWExIDEgMCAwIDAgMSAxaDEyYTEgMSAwIDAgMCAxLTFWOE0xMCAxMmg0Ii8%2BPC9zdmc%2B)](https://doi.org/10.5281/zenodo.25010693)
