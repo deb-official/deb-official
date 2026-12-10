@@ -35,9 +35,18 @@ and how to teach smaller models **where to look**.
 **Making smaller models better.** Attention pretraining and mechanistic distillation: **PLANT** plants label-specific attention before fine-tuning begins; **MISTILL** teaches a student *where to look* as well as *what to write*.
 
 <div align="center">
-  <img src="plant-attention.gif" alt="PLANT moves each label's attention onto the words that signal it — a clinical note with attention highlights shifting from random to planted" width="560" />
-  <br>
-  <sub>PLANT at work: attention over a clinical note, random start vs. planted. <a href="https://debjyoti.org/plant/">debjyoti.org/plant</a></sub>
+<table>
+  <tr>
+    <td align="center" valign="middle">
+      <img src="plant-attention.gif" alt="PLANT moves each label's attention onto the words that signal it — a clinical note with attention highlights shifting from random to planted" width="300" /><br>
+      <sub><b>PLANT</b> · attention over a clinical note,<br>random start vs. planted · <a href="https://debjyoti.org/plant/">debjyoti.org/plant</a></sub>
+    </td>
+    <td align="center" valign="middle">
+      <img src="mistill-fig1.gif" alt="MISTILL Figure 1: the model writes N18.9 token by token; a loop-back head re-reads the near-miss N18.1, and the emission set carries the chapter decision at the final character" width="560" /><br>
+      <sub><b>MISTILL</b> · one coding decision, token by token —<br>Figure 1 of the paper · <a href="https://arxiv.org/abs/2606.06840">arXiv:2606.06840</a></sub>
+    </td>
+  </tr>
+</table>
 </div>
 
 ## 📝 Selected Publications
