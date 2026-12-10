@@ -48,6 +48,10 @@ and how to teach smaller models **where to look**.
 
 We plant label-specific attention before fine-tuning begins: a backbone-agnostic strategy for large label spaces that outperforms state-of-the-art methods, with the largest gains on rare labels.
 
+<div align="center">
+  <img src="plant-results.gif" alt="Macro-F1 on MIMIC-IV: four fine-tuned LLMs from 3.8B to 671B all score 19.5–20.5, below the prior best of 22.3; with PLANT each gains 3.0 points and passes it" width="480" />
+</div>
+
 [![NeurIPS 2026](https://img.shields.io/badge/NeurIPS-2026%20%C2%B7%20Main%20Track-6B4FBB?style=flat-square)](https://neurips.cc/virtual/2026/loc/sydney/poster/153443)
 [![Project page](https://img.shields.io/badge/project-debjyoti.org%2Fplant-000000?style=flat-square)](https://debjyoti.org/plant/)
 [![arXiv](https://img.shields.io/badge/arXiv-2410.23066-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2410.23066)
