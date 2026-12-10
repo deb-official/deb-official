@@ -2,10 +2,10 @@
 
 # Debjyoti Saha Roy
 
-**PhD candidate in Computer Science · Northeastern University**
+**PhD candidate in Computer Science · Northeastern University**<br>
 *[Khoury College of Computer Sciences](https://www.khoury.northeastern.edu) · advised by [Javed A. Aslam](https://www.ccs.neu.edu/home/jaa/) and [Byron C. Wallace](https://www.byronwallace.com/)*
 
-I study how language models choose a few right answers from thousands of candidates —
+I study how language models choose a few right answers from thousands of candidates —<br>
 and how to teach smaller models **where to look**.
 
 [![Website](https://img.shields.io/badge/debjyoti.org-000000?style=flat-square&logo=safari&logoColor=white)](https://debjyoti.org)
