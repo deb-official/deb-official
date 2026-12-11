@@ -84,7 +84,7 @@ Reasoning-trained language models can pick a document's few labels from thousand
 
 ## 📌 Pinned
 
-Implementation code for **PLANT** and **MISTILL**, and two pre-registered studies that bring PLANT's statistic to RL: **empty-trap** and **evidence-from-labels**. Also the source of [debjyoti.org](https://debjyoti.org) and my [digital card](https://debjyoti.org/card/) — all pinned below.
+Implementation code for **PLANT** and **MISTILL**, and two pre-registered studies that bring PLANT's statistic to RL: **empty-trap** and **evidence-from-labels**. Also the source of [debjyoti.org](https://debjyoti.org), and [**claude-watch**](https://github.com/deb-official/claude-watch), an iPhone app to see and answer my Claude Code sessions — all pinned below. My [digital card](https://debjyoti.org/card/) is on the site.
 
 ---
 
